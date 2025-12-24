@@ -2,7 +2,7 @@ public class MainApp {
 
     // Method 1: Prints welcome message
     public void printWelcome() {
-        System.out.println("Welcome to Git Practice Project");
+        System.out.println("Om NamahShivaya");
     }
 
     // Method 2: Adds two numbers
